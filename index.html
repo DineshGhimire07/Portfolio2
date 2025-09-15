@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh Ghimire | Portfolio</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&family=Roboto+Mono:wght@400;700&display.swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-dark">
+    <div id="spotlight"></div>
+
+    <audio id="swoosh-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-fast-air-woosh-1488.mp3" preload="auto"></audio>
+    <audio id="click-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-interface-device-click-2577.mp3" preload="auto"></audio>
+    <audio id="intro-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-dramatic-cinematic-impact-168.mp3" preload="auto"></audio>
+    
+    <div class="intro-container" id="intro-animation">
+        <div class="intro-d"><span class="d-straight"></span><span class="d-curve"></span></div>
+    </div>
+
+    <div class="profile-gate hidden" id="profile-gate">
+        <h2>Who's Viewing?</h2>
+        <div class="profile-container">
+            <div class="profile" data-profile="dinesh"><div class="avatar dinesh">👑</div><span>Dinesh</span></div>
+            <div class="profile" data-profile="recruiter"><div class="avatar recruiter">💼</div><span>Recruiter</span></div>
+            <div class="profile" data-profile="friend"><div class="avatar friend">😊</div><span>Friend</span></div>
+            <div class="profile" data-profile="stalker"><div class="avatar stalker">👀</div><span>Casual Stalker</span></div>
+        </div>
+    </div>
+    
+    <div id="main-content" class="hidden">
+        <header>
+            <nav>
+                <div class="nav-left">
+                    <h1 class="logo">DINESH</h1>
+                    <ul class="nav-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#projects-data">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="nav-icon" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M10,18a8,8,0,1,1,8-8A8,8,0,0,1,10,18ZM10,4a6,6,0,1,0,6,6A6,6,0,0,0,10,4Z"/><path d="M21,22a1,1,0,0,1-.71-.29l-4-4a1,1,0,0,1,1.42-1.42l4,4a1,1,0,0,1,0,1.42A1,1,0,0,1,21,22Z"/></svg></a>
+                    <a href="#" class="nav-icon notification" aria-label="Notifications"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19,14.69V10a7,7,0,0,0-6-6.92V2a1,1,0,0,0-2,0V3.08A7,7,0,0,0,5,10v4.69L3.29,18a1,1,0,0,0,0,1.42,1,1,0,0,0,.71-.29H10a2,2,0,0,0,4,0h6a1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.42ZM8,10a4,4,0,0,1,8,0v4H8Zm4,10a1.26,1.26,0,0,1-1-.59,1,1,0,0,1,0-.82,1.26,1.26,0,0,1,1-.59,1.13,1.13,0,0,1,1.08.7,1,1,0,0,1-.22.9,1.14,1.14,0,0,1-.86.4Z"/></svg></a>
+                    <div id="theme-selector">
+                        <div id="theme-icon" aria-label="Change Theme"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12,14a2,2,0,1,0-2-2A2,2,0,0,0,12,14Zm6.87-2.13a1,1,0,0,0-1,.12,4,4,0,0,1-4.87,4.87,1,1,0,0,0,.12,1,1,1,0,0,0,1,.56,1,1,0,0,0,.56-.17A6,6,0,0,0,19.44,13a1,1,0,0,0-.57-1.1Zm-10.31,5A4,4,0,0,1,5.69,12a1,1,0,0,0-1-.12,1,1,0,0,0-.57,1.1A6,6,0,0,0,8.56,17.83a1,1,0,0,0,.56.17,1,1,0,0,0,.57-1.71A1,1,0,0,0,8.56,16.83Zm.88-11.3a1,1,0,0,0,1-.12A4,4,0,0,1,15.28,7.69a1,1,0,1,0,1.13-1.68A6,6,0,0,0,7.69,3.56a1,1,0,0,0-.12,1,1,1,0,0,0,1,.88ZM12,8a4,4,0,1,1-4,4A4,4,0,0,1,12,8Zm0-6a1,1,0,0,0,1-1V0a1,1,0,0,0-2,0V1A1,1,0,0,0,12,2Zm0,20a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V23A1,1,0,0,0,12,22ZM4.22,5.64a1,1,0,0,0,1.42,0,1,1,0,0,0,0-1.42L4.22,2.81a1,1,0,0,0-1.42,1.42ZM18.36,19.78a1,1,0,0,0,0-1.42,1,1,0,0,0-1.42,0l-1.42,1.42a1,1,0,1,0,1.42,1.42ZM22,12a1,1,0,0,0-1-1H20a1,1,0,0,0,0,2h1A1,1,0,0,0,22,12ZM3,11H2a1,1,0,0,0,0,2H3a1,1,0,0,0,0-2ZM19.78,5.64a1,1,0,0,0-1.42-1.42L16.94,5.64a1,1,0,0,0,1.42,1.42ZM5.64,19.78a1,1,0,0,0,1.42,1.42l1.42-1.42a1,1,0,0,0-1.42-1.42Z"/></svg></div>
+                        <ul id="theme-menu">
+                            <li data-theme="theme-dark">Netflix Dark</li>
+                            <li data-theme="theme-terminal">Terminal Green</li>
+                            <li data-theme="theme-blueprint">Blueprint</li>
+                        </ul>
+                    </div>
+                    <div class="profile-dropdown">
+                        <div class="profile-face">:)</div>
+                        <span class="dropdown-caret"></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content" data-aos="fade-right">
+                    <div class="netflix-brand">
+                        <svg class="netflix-n-logo" viewBox="0 0 115 310" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 310V0H33L33.2727 309.727H33V310H0ZM82.2727 0V310H115V0H82.2727ZM82 154.864L33 0H82V154.864Z" fill="currentColor"/></svg>
+                        <span>PORTFOLIO</span>
+                    </div>
+                    <h1>Dinesh Ghimire</h1>
+                    <p>Aspiring AI & Automation Builder exploring data analytics for business impact. Welcome to my digital space.</p>
+                    <div class="hero-actions">
+                        <a href="https://www.linkedin.com/in/dnessg/" target="_blank" class="hero-btn btn-primary">
+                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            LinkedIn
+                        </a>
+                        <a href="resume.pdf" download class="hero-btn btn-secondary">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 16.5l-6-6h4v-5.5h4v5.5h4l-6 6zm-8-11.5v14h16v-14h-16z"/></svg>
+                            Download Resume
+                        </a>
+                        <div id="age-counter"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="about" data-aos="fade-up"><div class="category-row about-section"><h2>About Me</h2><p>I’m a BBA Entrepreneurship student with a science background (PCMB) and growing experience in data analytics, automation, and AI. I’ve worked on BI projects using Power BI and I’m building my skills in Python for data analysis and automation.</p></div></section>
+
+            <section id="journey" class="journey-timeline" data-aos="fade-up">
+                <h2>My Journey</h2>
+                <div class="timeline-track">
+                    <div class="timeline-milestone" data-aos="fade-right"><p class="milestone-date">2023</p><h3 class="milestone-title">Began BBA Program</h3><p class="milestone-desc">Started my journey in business and entrepreneurship, laying the foundation for my analytical skills.</p></div>
+                    <div class="timeline-milestone" data-aos="fade-right" data-aos-delay="100"><p class="milestone-date">2024</p><h3 class="milestone-title">Leadership Roles at CLZ Clubs</h3><p class="milestone-desc">Took on leadership positions as Secretary and Head of Marketing in university clubs, honing my management skills.</p></div>
+                    <div class="timeline-milestone" data-aos="fade-right" data-aos-delay="200"><p class="milestone-date">2025</p><h3 class="milestone-title">First Data Project & Internship</h3><p class="milestone-desc">Dove into the professional world with my first data analyst internship and major projects using Power BI.</p></div>
+                    <div class="timeline-milestone" data-aos="fade-right" data-aos-delay="300"><p class="milestone-date">Today</p><h3 class="milestone-title">Exploring New Frontiers</h3><p class="milestone-desc">Actively building my skills in AI & Automation, Game Development, and Cinematography.</p></div>
+                </div>
+            </section>
+
+            <section id="experience" class="category-row" data-aos="fade-up">
+                <h2>Experience</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card"><div class="card-content"><h3>Junior Data Analyst</h3></div><div class="card-details"><p>RK Business Group (Sep 2025 - Present)</p></div></div>
+                    <div class="card"><div class="card-content"><h3>Data Analyst Intern</h3></div><div class="card-details"><p>RK Business Group (May 2025 - Jun 2025)</p></div></div>
+                    <div class="card"><div class="card-content"><h3>Operational Intern</h3></div><div class="card-details"><p>Placeholder Corp (Summer 2025)</p></div></div>
+                    <div class="card"><div class="card-content"><h3>Student Coordinator</h3></div><div class="card-details"><p>Training & Placement (Feb 2025 - Jul 2025)</p></div></div>
+                    <div class="card"><div class="card-content"><h3>Head of Marketing & PR</h3></div><div class="card-details"><p>Avinya (Feb 2025 - Aug 2025)</p></div></div>
+                    <div class="card"><div class="card-content"><h3>Secretary</h3></div><div class="card-details"><p>Harmonia HR Club (Jan 2025 - Aug 2025)</p></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="projects-data" class="category-row" data-aos="fade-up">
+                <h2>Data Analyst Projects</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="Retail Sales Dashboard" data-image="https://via.placeholder.com/900x400.png?text=Retail+Sales" data-tech="Power BI,DAX,Data Modeling" data-description="Analyzed sales data to identify top-performing products and regional trends, leading to a 15% increase in marketing ROI."><img src="https://via.placeholder.com/280x160.png?text=Sales+Dashboard" alt="Project"><div class="overlay"><h3>Retail Sales Dashboard</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Website Traffic Analysis" data-image="https://via.placeholder.com/900x400.png?text=Web+Traffic" data-tech="Google Analytics,Python,Matplotlib" data-description="Deep dive into user behavior, identifying key drop-off points in the conversion funnel."><img src="https://via.placeholder.com/280x160.png?text=Web+Analytics" alt="Project"><div class="overlay"><h3>Website Traffic Analysis</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Customer Segmentation" data-image="https://via.placeholder.com/900x400.png?text=Customer+Segments" data-tech="SQL,Python,Scikit-learn" data-description="Used K-Means clustering to group customers into distinct segments for targeted marketing campaigns."><img src="https://via.placeholder.com/280x160.png?text=Customer+Segmentation" alt="Project"><div class="overlay"><h3>Customer Segmentation</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="A/B Testing Analysis" data-image="https://via.placeholder.com/900x400.png?text=A/B+Test" data-tech="Statistics,Pandas,Jupyter" data-description="Evaluated the results of a marketing campaign's A/B test to determine the statistically significant winner."><img src="https://via.placeholder.com/280x160.png?text=A/B+Testing" alt="Project"><div class="overlay"><h3>A/B Testing Analysis</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Inventory Optimization" data-image="https://via.placeholder.com/900x400.png?text=Inventory" data-tech="Excel,SQL" data-description="Created a model to forecast demand and optimize stock levels, reducing carrying costs by 10%."><img src="https://via.placeholder.com/280x160.png?text=Inventory+Optimization" alt="Project"><div class="overlay"><h3>Inventory Optimization</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Financial Forecasting" data-image="https://via.placeholder.com/900x400.png?text=Forecasting" data-tech="Python,Pandas,StatsModels" data-description="Built a time-series model to predict future revenue based on historical data."><img src="https://via.placeholder.com/280x160.png?text=Financial+Forecasting" alt="Project"><div class="overlay"><h3>Financial Forecasting</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Employee Performance Metrics" data-image="https://via.placeholder.com/900x400.png?text=HR+Analytics" data-tech="Power BI,HR Data" data-description="Developed a dashboard for the HR department to track key performance indicators."><img src="https://via.placeholder.com/280x160.png?text=HR+Analytics" alt="Project"><div class="overlay"><h3>Employee Performance Metrics</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="projects-ai" class="category-row" data-aos="fade-up">
+                <h2>AI & Machine Learning Projects</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="Sentiment Analysis of Reviews" data-image="https://via.placeholder.com/900x400.png?text=Sentiment+Analysis" data-tech="Python,NLTK,Scikit-learn" data-description="Trained a classifier to determine if customer reviews were positive, negative, or neutral."><img src="https://via.placeholder.com/280x160.png?text=Sentiment+Analysis" alt="Project"><div class="overlay"><h3>Sentiment Analysis of Reviews</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Image Recognition for Inventory" data-image="https://via.placeholder.com/900x400.png?text=Image+Recognition" data-tech="OpenCV,TensorFlow,Python" data-description="Built a model to identify and count products on a shelf from a single image."><img src="https://via.placeholder.com/280x160.png?text=Image+Recognition" alt="Project"><div class="overlay"><h3>Image Recognition for Inventory</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Spam Email Classifier" data-image="https://via.placeholder.com/900x400.png?text=Spam+Classifier" data-tech="NLP,Python" data-description="A classic ML project to classify emails as spam or not based on their content."><img src="https://via.placeholder.com/280x160.png?text=Spam+Classifier" alt="Project"><div class="overlay"><h3>Spam Email Classifier</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Movie Recommendation Engine" data-image="https://via.placeholder.com/900x400.png?text=Recommendation" data-tech="Pandas,Collaborative Filtering" data-description="Developed a system that suggests movies to users based on their viewing history."><img src="https://via.placeholder.com/280x160.png?text=Recommendation+Engine" alt="Project"><div class="overlay"><h3>Movie Recommendation Engine</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Customer Churn Prediction Model" data-image="https://via.placeholder.com/900x400.png?text=Churn+Prediction" data-tech="Scikit-learn,Logistic Regression" data-description="A model that predicts which customers are most likely to cancel their subscription."><img src="https://via.placeholder.com/280x160.png?text=Churn+Prediction" alt="Project"><div class="overlay"><h3>Customer Churn Prediction Model</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Sales Forecasting with LSTM" data-image="https://via.placeholder.com/900x400.png?text=LSTM+Forecast" data-tech="Keras,TensorFlow" data-description="Used a Long Short-Term Memory neural network for advanced time-series forecasting."><img src="https://via.placeholder.com/280x160.png?text=LSTM+Forecasting" alt="Project"><div class="overlay"><h3>Sales Forecasting with LSTM</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="NLP Chatbot Core Logic" data-image="https://via.placeholder.com/900x400.png?text=NLP+Chatbot" data-tech="NLP,Python" data-description="The foundational logic for an NLP-based chatbot, capable of understanding intent."><img src="https://via.placeholder.com/280x160.png?text=NLP+Chatbot" alt="Project"><div class="overlay"><h3>NLP Chatbot Core Logic</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="projects-n8n" class="category-row" data-aos="fade-up">
+                <h2>N8N Automation Projects</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="Automated Reporting to Slack" data-image="https://via.placeholder.com/900x400.png?text=Slack+Bot" data-tech="N8N,APIs,Slack" data-description="A workflow that pulls daily sales data from a database and posts a summary to a Slack channel."><img src="https://via.placeholder.com/280x160.png?text=Slack+Reporting" alt="Project"><div class="overlay"><h3>Automated Reporting to Slack</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="CRM & Email List Sync" data-image="https://via.placeholder.com/900x400.png?text=CRM+Sync" data-tech="N8N,HubSpot,Mailchimp" data-description="Keeps new contacts in our CRM perfectly in sync with our marketing email lists."><img src="https://via.placeholder.com/280x160.png?text=CRM+Sync" alt="Project"><div class="overlay"><h3>CRM & Email List Sync</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Social Media Content Scheduler" data-image="https://via.placeholder.com/900x400.png?text=Social+Scheduler" data-tech="N8N,Airtable,Twitter API" data-description="Pulls content from an Airtable base and posts it to Twitter on a predefined schedule."><img src="https://via.placeholder.com/280x160.png?text=Social+Media+Scheduler" alt="Project"><div class="overlay"><h3>Social Media Content Scheduler</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="E-commerce Order Processing" data-image="https://via.placeholder.com/900x400.png?text=Order+Processing" data-tech="N8N,Shopify,Google Sheets" data-description="When a new order comes in on Shopify, this workflow adds it to a Google Sheet for fulfillment."><img src="https://via.placeholder.com/280x160.png?text=E-commerce+Automation" alt="Project"><div class="overlay"><h3>E-commerce Order Processing</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Automated Invoice Generation" data-image="https://via.placeholder.com/900x400.png?text=Invoicing" data-tech="N8N,Stripe,PDF" data-description="Automatically generates and emails a PDF invoice when a payment is processed in Stripe."><img src="https://via.placeholder.com/280x160.png?text=Automated+Invoicing" alt="Project"><div class="overlay"><h3>Automated Invoice Generation</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="games" class="category-row" data-aos="fade-up">
+                <h2>Games I've Built</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="Air Fruit Ninja" data-image="https://via.placeholder.com/900x400.png?text=Air+Fruit+Ninja" data-tech="OpenCV,Python,Computer Vision" data-description="A motion-controlled version of the classic game. Players use hand movements, tracked by a webcam, to slice on-screen fruit."><img src="https://via.placeholder.com/280x160.png?text=Air+Fruit+Ninja" alt="Game"><div class="overlay"><h3>Air Fruit Ninja</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Air Chess" data-image="chess.png" data-tech="OpenCV,Python,Mediapipe" data-description="A proof-of-concept allowing users to play chess by pointing at pieces and squares, with hand gestures tracked by a webcam."><img src="chess.png" alt="Game"><div class="overlay"><h3>Air Chess</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Py-Pong" data-image="https://via.placeholder.com/900x400.png?text=Py-Pong" data-tech="Pygame" data-description="A classic implementation of the game Pong, built from scratch using the Pygame library in Python."><img src="https://via.placeholder.com/280x160.png?text=Py-Pong" alt="Game"><div class="overlay"><h3>Py-Pong</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="apps" class="category-row" data-aos="fade-up">
+                <h2>App Development</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="TaskFlow" data-tech="Flutter,Firebase" data-description="A cross-platform task management app."><img src="https://via.placeholder.com/280x160.png?text=TaskFlow" alt="App"><div class="overlay"><h3>TaskFlow</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="BudgetWise" data-tech="React Native,SQLite" data-description="A mobile expense tracker."><img src="https://via.placeholder.com/280x160.png?text=BudgetWise" alt="App"><div class="overlay"><h3>BudgetWise</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="QuickNote" data-tech="Swift,CoreData" data-description="A minimalist note-taking app for iOS."><img src="https://via.placeholder.com/280x160.png?text=QuickNote" alt="App"><div class="overlay"><h3>QuickNote</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="CodeSnippet Manager" data-tech="Electron,JavaScript" data-description="A desktop app for developers."><img src="https://via.placeholder.com/280x160.png?text=CodeSnippet+Manager" alt="App"><div class="overlay"><h3>CodeSnippet Manager</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Habit Tracker" data-tech="Kotlin,Android Jetpack" data-description="An Android app for building good habits."><img src="https://via.placeholder.com/280x160.png?text=Habit+Tracker" alt="App"><div class="overlay"><h3>Habit Tracker</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Travel Planner" data-tech="React,Firebase" data-description="A web app for organizing trip itineraries."><img src="https://via.placeholder.com/280x160.png?text=Travel+Planner" alt="App"><div class="overlay"><h3>Travel Planner</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Recipe Finder" data-tech="Vue.js,Public API" data-description="Find recipes based on ingredients you have."><img src="https://via.placeholder.com/280x160.png?text=Recipe+Finder" alt="App"><div class="overlay"><h3>Recipe Finder</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Fitness Log" data-tech="Flutter" data-description="Log your workouts and track progress."><img src="https://via.placeholder.com/280x160.png?text=Fitness+Log" alt="App"><div class="overlay"><h3>Fitness Log</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Reading List" data-tech="JavaScript,Local Storage" data-description="A simple PWA to track books."><img src="https://via.placeholder.com/280x160.png?text=Reading+List" alt="App"><div class="overlay"><h3>Reading List</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Gift Reminder" data-tech="React Native" data-description="Never forget a birthday again."><img src="https://via.placeholder.com/280x160.png?text=Gift+Reminder" alt="App"><div class="overlay"><h3>Gift Reminder</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+
+            <section id="cinematography" class="category-row" data-aos="fade-up">
+                <h2>Cinematography</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                     <div class="card project-card modal-trigger" data-title="Urban Rush" data-image="https://via.placeholder.com/900x400.png?text=Urban+Timelapse" data-tech="Timelapse,Premiere Pro" data-description="A hyper-lapse video capturing the energy of the city from dawn to dusk."><img src="https://via.placeholder.com/280x160.png?text=Urban+Rush" alt="Cinematography"><div class="overlay"><h3>Urban Rush</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Monsoon Moods" data-image="https://via.placeholder.com/900x400.png?text=Monsoon" data-tech="Slow Motion,Color Grading" data-description="A short film capturing the beauty and melancholy of the rainy season."><img src="https://via.placeholder.com/280x160.png?text=Monsoon+Moods" alt="Cinematography"><div class="overlay"><h3>Monsoon Moods</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Streetlight Stories" data-image="https://via.placeholder.com/900x400.png?text=Streetlights" data-tech="Low Light Videography" data-description="A series of portraits of nightlife under the glow of streetlights."><img src="https://via.placeholder.com/280x160.png?text=Streetlight+Stories" alt="Cinematography"><div class="overlay"><h3>Streetlight Stories</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Market Colors" data-image="https://via.placeholder.com/900x400.png?text=Market+Colors" data-tech="Drone Videography,Davinci Resolve" data-description="A vibrant aerial tour of a bustling local market."><img src="https://via.placeholder.com/280x160.png?text=Market+Colors" alt="Cinematography"><div class="overlay"><h3>Market Colors</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="achievements" class="category-row" data-aos="fade-up">
+                <h2>Achievements</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card project-card modal-trigger" data-title="National Advertisement Competition" data-video-url="https://www.youtube.com/embed/dQw4w9WgXcQ" data-tech="Creative Direction,Video Editing" data-description="Our team won 1st Place in the 2024 National Advertisement Competition for our compelling and innovative ad campaign."><img src="https://via.placeholder.com/280x160.png?text=Ad+Competition+Video" alt="Achievement"><div class="overlay"><h3>1st Place: Ad Competition</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Poster Presentation Prodigy" data-image="https://via.placeholder.com/900x400.png?text=Poster+Image" data-tech="Data Visualization,Public Speaking" data-description="Won 1st Place for a poster presentation on Youth Unemployment & Sustainability."><img src="https://via.placeholder.com/280x160.png?text=Poster+Presentation" alt="Achievement"><div class="overlay"><h3>1st Place: Poster Presentation</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Quiz Mania: HR Challenge" data-image="https://via.placeholder.com/900x400.png?text=Medal+Photo" data-tech="Human Resources,Teamwork" data-description="Secured 1st Place in a university-wide HR-themed quiz competition."><img src="https://via.placeholder.com/280x160.png?text=Quiz+Mania" alt="Achievement"><div class="overlay"><h3>1st Place: Quiz Mania</h3></div></div>
+                    <div class="card project-card modal-trigger" data-title="Constitutional Values Quiz" data-image="https://via.placeholder.com/900x400.png?text=Certificate" data-tech="Civic Knowledge" data-description="Awarded 3rd place in a quiz competition on constitutional values and fundamental duties."><img src="https://via.placeholder.com/280x160.png?text=Constitutional+Quiz" alt="Achievement"><div class="overlay"><h3>3rd Place: Constitutional Quiz</h3></div></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="skills" class="category-row" data-aos="fade-up">
+                <h2>Skills</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card skill-card"><h3>Data Analysis</h3></div>
+                    <div class="card skill-card"><h3>AI / Machine Learning</h3></div>
+                    <div class="card skill-card"><h3>Web Development</h3></div>
+                    <div class="card skill-card"><h3>JavaScript</h3></div>
+                    <div class="card skill-card"><h3>App Development</h3></div>
+                    <div class="card skill-card"><h3>Game Development</h3></div>
+                    <div class="card skill-card"><h3>Power BI</h3></div>
+                    <div class="card skill-card"><h3>Python & Pandas</h3></div>
+                    <div class="card skill-card"><h3>N8N Automation</h3></div>
+                    <div class="card skill-card"><h3>OpenCV</h3></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+            
+            <section id="hobbies" class="category-row" data-aos="fade-up">
+                <h2>Hobbies & Interests</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card simple-card"><h3>Astrophotography</h3></div><div class="card simple-card"><h3>3D Printing</h3></div><div class="card simple-card"><h3>Building Mechanical Keyboards</h3></div><div class="card simple-card"><h3>Espresso Brewing</h3></div><div class="card simple-card"><h3>Bouldering</h3></div><div class="card simple-card"><h3>Learning Japanese</h3></div><div class="card simple-card"><h3>Drone Cinematography</h3></div><div class="card simple-card"><h3>Reading Sci-Fi Novels</h3></div><div class="card simple-card"><h3>Playing Chess</h3></div><div class="card simple-card"><h3>Hiking</h3></div><div class="card simple-card"><h3>Retro Gaming</h3></div><div class="card simple-card"><h3>Cooking</h3></div><div class="card simple-card"><h3>Podcasting</h3></div><div class="card simple-card"><h3>Urban Exploration</h3></div><div class="card simple-card"><h3>Calligraphy</h3></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+
+            <section id="books" class="category-row" data-aos="fade-up">
+                <h2>Books I've Read</h2><button class="arrow arrow-left">‹</button>
+                <div class="row-content">
+                    <div class="card simple-card"><h3>Sapiens</h3></div><div class="card simple-card"><h3>Atomic Habits</h3></div><div class="card simple-card"><h3>The Lean Startup</h3></div><div class="card simple-card"><h3>Thinking, Fast and Slow</h3></div><div class="card simple-card"><h3>Principles by Ray Dalio</h3></div><div class="card simple-card"><h3>Zero to One</h3></div><div class="card simple-card"><h3>Dune</h3></div><div class="card simple-card"><h3>The Three-Body Problem</h3></div><div class="card simple-card"><h3>Project Hail Mary</h3></div><div class="card simple-card"><h3>The Almanack of Naval Ravikant</h3></div><div class="card simple-card"><h3>Man's Search for Meaning</h3></div><div class="card simple-card"><h3>How to Win Friends & Influence People</h3></div><div class="card simple-card"><h3>Factfulness</h3></div><div class="card simple-card"><h3>The Wright Brothers</h3></div>
+                </div><button class="arrow arrow-right">›</button>
+            </section>
+        </main>
+        
+        <footer id="contact"><h2>Contact Me</h2><div class="contact-links"><p>📞 9310929479</p><p>✉️ <a href="mailto:ghimiredinesh221@gmail.com">ghimiredinesh221@gmail.com</a></p><p>🔗 <a href="https://www.linkedin.com/in/dnessg" target="_blank">linkedin.com/in/dnessg</a></p></div><p>© 2025 Dinesh Ghimire | Portfolio</p></footer>
+    </div>
+
+    <div id="project-modal">
+        <div class="modal-content">
+            <button class="modal-close-btn">&times;</button>
+            <div class="modal-header">
+                <div class="modal-header-image" id="modal-header-image"></div>
+                <div class="modal-header-video" id="modal-header-video"></div>
+                <h2 id="modal-title"></h2>
+            </div>
+            <div class="modal-body">
+                <p id="modal-description"></p>
+                <h3>Tech Stack / Keywords</h3>
+                <div class="tech-stack" id="modal-tech"></div>
+            </div>
+        </div>
+    </div>
+    <div id="chatbot-container"><div id="chatbot-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20,2H4A2,2,0,0,0,2,4V16a2,2,0,0,0,2,2H18l4,4V4A2,2,0,0,0,20,2ZM12,14a2,2,0,1,1,2-2A2,2,0,0,1,12,14Zm4-4a2,2,0,1,1,2-2A2,2,0,0,1,16,10ZM8,10a2,2,0,1,1,2-2A2,2,0,0,1,8,10Z"/></svg></div><div id="chat-window"><div class="chat-header"><h3>AI Assistant</h3><button id="chat-close-btn">&times;</button></div><div class="chat-messages" id="chat-messages"></div><form class="chat-input-form" id="chat-form"><input type="text" id="chat-input" placeholder="Ask about skills..." autocomplete="off"><button type="submit">Send</button></form></div></div>
+    <div id="password-modal" class="hidden"><div class="password-box"><h3>Enter Password</h3><form id="password-form"><input type="password" id="password-input" autofocus><button type="submit">Enter</button></form><p id="password-error"></p></div></div>
+
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+</body>
+</html>
